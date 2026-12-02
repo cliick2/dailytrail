@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dailytrail – Daily Walks, Easy Trails and Outdoor Basics for Everyone</title>
+<meta name="description" content="Dailytrail is a friendly guide to daily walks and beginner-friendly trails: how to choose a route, what to carry, how to stay safe and how to leave nature as you found it.">
+<!-- Allow Google crawlers (Search, Ads landing page review, AdSense) to read this page -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="AdsBot-Google" content="index, follow">
+<meta name="Mediapartners-Google" content="index, follow">
+<meta name="theme-color" content="#23304a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#23304a;--bg:#f3f5f0;--sun:#ff9a4d;--pine:#2f7d5b;--berry:#d9456b;--sky:#cfe6ef;--moss:#dcebd3;--mute:#52607a;--line:#d5dccd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Karla',Arial,sans-serif;font-size:18.5px;line-height:1.7;color:var(--ink);background:var(--bg)}
+h1,h2,h3,.logo{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+h1,h2,h3{line-height:1.12}
+nav,summary,.lab{font-family:'Karla',Arial,sans-serif}
+a{color:var(--berry)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header{background:var(--ink);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;font-size:28px;color:#fff;text-decoration:none}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15.5px;font-weight:500}
+nav a{color:#d3dcee;text-decoration:none}
+nav a:hover{color:var(--sun)}
+.hero{position:relative;background:linear-gradient(180deg,#3d3a78 0%,#c4577a 45%,#ff9a4d 78%,#ffd08a 100%);color:#fff;overflow:hidden}
+.hero .wrap{padding-top:60px;position:relative;z-index:2}
+.hero h1{font-size:clamp(44px,7.4vw,92px);max-width:760px}
+.hero p{margin-top:16px;max-width:520px;color:#ffeee2;font-size:19px}
+.hero svg.scene{display:block;width:100%;height:auto;margin-top:-30px;position:relative;z-index:1}
+.lab{display:inline-block;background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:3px 14px;border-radius:30px;margin-bottom:16px}
+section{padding:72px 0}
+.white{background:#fff}
+.head{max-width:640px;margin-bottom:36px}
+.head h2{font-size:clamp(32px,4.8vw,50px)}
+.head p{color:var(--mute);margin-top:10px}
+.trails{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px}
+.trail{background:#fff;border-radius:22px;overflow:hidden;border:2px solid var(--ink)}
+.trail svg{width:100%;height:150px;display:block;border-bottom:2px solid var(--ink)}
+.trail div{padding:18px 22px 22px}
+.trail h3{font-size:27px}
+.trail em{font-style:normal;font-weight:700;font-size:14.5px;color:var(--pine)}
+.trail p{font-size:16.5px;color:var(--mute);line-height:1.6;margin-top:4px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.split svg{width:100%;height:auto;display:block;border-radius:24px;border:2px solid var(--ink)}
+.split h2{font-size:clamp(32px,4.6vw,46px);margin-bottom:12px}
+.split p{color:var(--mute);margin-bottom:10px}
+.pack{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.pack div{background:var(--moss);border:2px solid var(--ink);border-radius:20px;padding:16px 10px;text-align:center}
+.pack svg{width:70px;height:70px}
+.pack b{display:block;font-size:17px;margin-top:4px}
+.pack span{font-size:14.5px;color:var(--mute);line-height:1.4;display:block}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border:2px solid var(--ink);border-radius:20px;overflow:hidden;background:#fff}
+.rules div{padding:22px 20px;border-right:2px solid var(--ink)}
+.rules div:last-child{border-right:0}
+.rules h3{font-size:23px;color:var(--pine);margin-bottom:4px}
+.rules p{font-size:16px;color:var(--mute);line-height:1.55}
+.chk{list-style:none;margin-top:8px}
+.chk li{margin:10px 0;padding-left:34px;position:relative}
+.chk li:before{content:"";position:absolute;left:0;top:7px;width:20px;height:20px;border-radius:50%;background:var(--sun);border:2px solid var(--ink)}
+.dusk{background:var(--ink);color:#fff;text-align:center;padding:68px 0}
+.dusk h2{font-size:clamp(30px,5vw,48px);max-width:780px;margin:0 auto 12px}
+.dusk p{max-width:580px;margin:0 auto;color:#c4cfe4}
+details{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:14px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-size:19px;font-weight:700}
+details p{margin-top:8px;color:var(--mute);font-size:16.5px}
+.legal{background:var(--sky);padding:56px 0;border-top:2px solid var(--ink)}
+.legal article{max-width:800px}
+.legal h2{font-size:36px;margin-bottom:4px}
+.legal p{font-size:16.5px;color:#304460;margin-top:10px}
+.upd{font-size:14px;color:var(--mute)}
+footer{background:var(--ink);color:#b8c5de;padding:30px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:#fff;margin-right:16px}
+@media(max-width:820px){.split{grid-template-columns:1fr}.rules div{border-right:0;border-bottom:2px solid var(--ink)}section{padding:50px 0}.hero .wrap{padding-top:40px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="boot" viewBox="0 0 100 100"><path d="M20 12h30v30l28 10c10 4 14 10 14 20v10H14V12z" fill="#b87a4a" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/><rect x="12" y="76" width="82" height="12" rx="5" fill="#23304a"/><path d="M20 28h30M20 40h30" stroke="#23304a" stroke-width="3"/></symbol>
+<symbol id="bottle" viewBox="0 0 100 100"><rect x="36" y="6" width="28" height="14" rx="4" fill="#23304a"/><path d="M34 20h32l6 14v50a8 8 0 0 1-8 8H36a8 8 0 0 1-8-8V34z" fill="#5fb7ff" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/><path d="M28 54h44" stroke="#fff" stroke-width="4"/></symbol>
+<symbol id="pack" viewBox="0 0 100 100"><path d="M30 20a20 20 0 0 1 40 0" fill="none" stroke="#23304a" stroke-width="5"/><rect x="20" y="22" width="60" height="68" rx="16" fill="#d9456b" stroke="#23304a" stroke-width="3"/><rect x="32" y="52" width="36" height="26" rx="8" fill="#ffb3c6" stroke="#23304a" stroke-width="3"/><path d="M32 40h36" stroke="#23304a" stroke-width="3"/></symbol>
+<symbol id="map" viewBox="0 0 100 100"><path d="M10 20l26-8 28 10 26-8v66l-26 8-28-10-26 8z" fill="#fff" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/><path d="M36 12v66M64 22v66" stroke="#23304a" stroke-width="2"/><path d="M20 62c14-6 18-22 32-14s18 12 32-8" stroke="#d9456b" stroke-width="4" fill="none" stroke-dasharray="6 5" stroke-linecap="round"/></symbol>
+<symbol id="hat" viewBox="0 0 100 100"><path d="M24 54c0-22 12-32 26-32s26 10 26 32z" fill="#2f7d5b" stroke="#23304a" stroke-width="3"/><path d="M8 58q42 14 84 0 2 8-4 12-38 12-76 0-6-4-4-12z" fill="#256349" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/></symbol>
+<symbol id="aid" viewBox="0 0 100 100"><rect x="12" y="26" width="76" height="58" rx="10" fill="#fff" stroke="#23304a" stroke-width="3"/><path d="M36 26v-8a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v8" fill="none" stroke="#23304a" stroke-width="3"/><path d="M50 40v30M35 55h30" stroke="#d9456b" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="tree" viewBox="0 0 100 100"><path d="M50 6L20 46h16L14 76h72L64 46h16z" fill="#2f7d5b" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/><rect x="44" y="76" width="12" height="18" fill="#7a5233" stroke="#23304a" stroke-width="3"/></symbol>
+<symbol id="sun" viewBox="0 0 100 100"><circle cx="50" cy="50" r="24" fill="#ffd36a" stroke="#23304a" stroke-width="3"/><g stroke="#23304a" stroke-width="4" stroke-linecap="round"><path d="M50 8v12M50 80v12M8 50h12M80 50h12M20 20l8 8M72 72l8 8M80 20l-8 8M28 72l-8 8"/></g></symbol>
+<symbol id="compass" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#fff" stroke="#23304a" stroke-width="4"/><path d="M50 18l12 32-12 32-12-32z" fill="#d9456b" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/><path d="M50 18l12 32H38z" fill="#ff9a4d" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/></symbol>
+<symbol id="foot" viewBox="0 0 100 100"><g fill="#23304a"><ellipse cx="34" cy="62" rx="12" ry="18"/><ellipse cx="22" cy="38" rx="4" ry="5"/><ellipse cx="32" cy="32" rx="4" ry="5"/><ellipse cx="43" cy="33" rx="4" ry="5"/><ellipse cx="66" cy="42" rx="12" ry="18"/><ellipse cx="54" cy="18" rx="4" ry="5"/><ellipse cx="64" cy="12" rx="4" ry="5"/><ellipse cx="75" cy="13" rx="4" ry="5"/></g></symbol>
+<symbol id="tent" viewBox="0 0 100 100"><path d="M6 86L50 14l44 72z" fill="#ff9a4d" stroke="#23304a" stroke-width="3" stroke-linejoin="round"/><path d="M50 14v72M50 86L36 86l14-30 14 30z" stroke="#23304a" stroke-width="3" fill="#ffd9b3" stroke-linejoin="round"/></symbol>
+<symbol id="bird" viewBox="0 0 100 60"><path d="M4 40c16-30 30-26 46-6 16-20 30-24 46 6-18-12-32-8-46 8-14-16-28-20-46-8z" fill="#fff"/></symbol>
+</defs>
+</svg>
+
+<header>
+<div class="wrap">
+<a class="logo" href="#top" aria-label="Dailytrail home">
+<svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#ff9a4d"/><path d="M6 78L34 36l16 22 14-24 30 44z" fill="#23304a"/><path d="M10 84c24-4 40-14 60-6" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 9"/></svg>
+Dailytrail
+</a>
+<nav aria-label="Main"><a href="#trails">Trails</a><a href="#carry">What to carry</a><a href="#safe">Stay safe</a><a href="#manners">Trail manners</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#disclaimer">Disclaimer</a></nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<span class="lab">A walking guide for every day</span>
+<h1>One more step is how every trail begins.</h1>
+<p>Dailytrail is a calm, friendly guide to everyday walks and beginner-friendly trails: how to choose a route, what to carry, how to stay safe and how to leave the outdoors just as you found it.</p>
+</div>
+<svg class="scene" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Sunrise over layered mountains with a winding trail, pine trees and birds">
+<circle cx="740" cy="190" r="86" fill="#ffe7a8"/>
+<use href="#bird" x="150" y="70" width="60" height="36"/><use href="#bird" x="220" y="40" width="40" height="24"/><use href="#bird" x="360" y="90" width="48" height="29"/>
+<path d="M0 260L120 150 220 230 340 110 470 240 600 160 730 250 860 140 1000 250V380H0z" fill="#8f5f8f"/>
+<path d="M0 300L100 220 210 290 330 200 450 290 580 220 720 300 850 220 1000 300V380H0z" fill="#5f5a8a"/>
+<path d="M0 340L110 290 240 330 380 280 520 335 680 285 820 335 1000 295V380H0z" fill="#3b5d73"/>
+<path d="M0 380V350C200 330 360 360 520 345s330-20 480 0v35z" fill="#2f7d5b"/>
+<path d="M430 380C470 350 410 335 480 318S560 300 520 290" stroke="#f3d9a8" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M430 380C470 350 410 335 480 318S560 300 520 290" stroke="#23304a" stroke-width="3" fill="none" stroke-dasharray="3 14" stroke-linecap="round"/>
+<use href="#tree" x="80" y="288" width="80" height="80"/><use href="#tree" x="170" y="306" width="60" height="60"/><use href="#tree" x="790" y="290" width="84" height="84"/><use href="#tree" x="880" y="312" width="60" height="60"/><use href="#tent" x="650" y="320" width="56" height="56"/>
+</svg>
+</div>
+
+<section id="trails">
+<div class="wrap">
+<div class="head"><h2>Pick a trail that fits your day</h2><p>Start gently. Distance, climb and surface all change how a walk feels, so match them to your energy and experience.</p></div>
+<div class="trails">
+<div class="trail"><svg viewBox="0 0 300 150" role="img" aria-label="Flat easy path profile"><rect width="300" height="150" fill="#dcebd3"/><path d="M0 100h300v50H0z" fill="#2f7d5b"/><path d="M0 100C60 96 120 104 180 100s90-4 120 0" stroke="#23304a" stroke-width="4" fill="none"/><use href="#tree" x="30" y="48" width="50" height="50"/><use href="#tree" x="230" y="52" width="46" height="46"/><use href="#sun" x="130" y="12" width="46" height="46"/></svg><div><h3>The easy stroll</h3><em>Flat · under 3 km · up to an hour</em><p>Parks, riversides and village paths. Perfect for a daily habit, a chat or a first outing.</p></div></div>
+<div class="trail"><svg viewBox="0 0 300 150" role="img" aria-label="Gentle hills trail profile"><rect width="300" height="150" fill="#cfe6ef"/><path d="M0 150V108c40-40 80-40 120 0 40-50 80-50 120-6 24 8 40 4 60 0v48z" fill="#2f7d5b"/><path d="M0 108c40-40 80-40 120 0 40-50 80-50 120-6 24 8 40 4 60 0" stroke="#23304a" stroke-width="4" fill="none"/><use href="#tree" x="64" y="34" width="44" height="44"/><use href="#sun" x="230" y="10" width="42" height="42"/></svg><div><h3>The steady walk</h3><em>Gentle hills · 3–8 km · half a day</em><p>Forest tracks and rolling hills. Wear proper shoes and carry water and a snack.</p></div></div>
+<div class="trail"><svg viewBox="0 0 300 150" role="img" aria-label="Steep mountain trail profile"><rect width="300" height="150" fill="#e5dcf0"/><path d="M0 150V120L90 60l40 30 70-80 100 100v20z" fill="#5f5a8a"/><path d="M0 120L90 60l40 30 70-80 100 100" stroke="#23304a" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M190 22l-14 18 12-4 8 8zM86 62l-8 10 8-2 6 6z" fill="#fff"/></svg><div><h3>The big climb</h3><em>Steep · 8 km or more · full day</em><p>Mountain routes need fitness, planning, the right gear and a check of weather and daylight.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="white" id="carry">
+<div class="wrap">
+<div class="head"><h2>What to carry on a daily walk</h2><p>A small, light kit covers most outings. Add more as routes get longer.</p></div>
+<div class="pack">
+<div><svg viewBox="0 0 100 100"><use href="#boot"/></svg><b>Good footwear</b><span>Grip and support</span></div>
+<div><svg viewBox="0 0 100 100"><use href="#bottle"/></svg><b>Water</b><span>More in hot weather</span></div>
+<div><svg viewBox="0 0 100 100"><use href="#pack"/></svg><b>Small pack</b><span>Snack, layer, rain cover</span></div>
+<div><svg viewBox="0 0 100 100"><use href="#map"/></svg><b>Route map</b><span>Offline copy helps</span></div>
+<div><svg viewBox="0 0 100 100"><use href="#hat"/></svg><b>Sun hat</b><span>And sun protection</span></div>
+<div><svg viewBox="0 0 100 100"><use href="#aid"/></svg><b>First aid</b><span>Plasters and basics</span></div>
+</div>
+</div>
+</section>
+
+<section id="safe">
+<div class="wrap">
+<div class="split">
+<svg viewBox="0 0 460 340" role="img" aria-label="Trail map with route, markers, compass and sun"><rect width="460" height="340" fill="#dcebd3"/><path d="M0 250C80 200 140 280 230 230s150-70 230-20v130H0z" fill="#b9d7b0"/><path d="M0 110C70 70 120 130 190 90s130-60 200-20 50 30 70 20V0H0z" fill="#cfe6ef"/><path d="M60 300C100 240 60 200 140 170s140 20 190-40 20-60 70-70" stroke="#d9456b" stroke-width="6" fill="none" stroke-dasharray="12 10" stroke-linecap="round"/><g stroke="#23304a" stroke-width="3"><circle cx="60" cy="300" r="12" fill="#fff"/><circle cx="400" cy="60" r="12" fill="#ffd36a"/></g><use href="#tree" x="120" y="200" width="46" height="46"/><use href="#tree" x="170" y="212" width="38" height="38"/><use href="#tree" x="320" y="150" width="46" height="46"/><use href="#tent" x="250" y="230" width="46" height="46"/><use href="#compass" x="350" y="236" width="76" height="76"/><use href="#foot" x="80" y="240" width="30" height="30"/></svg>
+<div>
+<h2>Walking safely</h2>
+<p>Nearly every outdoor problem is easier when you plan before you leave.</p>
+<ul class="chk">
+<li>Check the weather and sunset time first.</li>
+<li>Tell someone your route and when you expect to return.</li>
+<li>Keep your phone charged and carry a backup light.</li>
+<li>Turn back early if the weather, path or energy changes.</li>
+<li>Stay on marked paths and respect warning signs.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="white" id="manners">
+<div class="wrap">
+<div class="head"><h2>Trail manners</h2><p>Simple habits that keep paths pleasant for people, plants and wildlife.</p></div>
+<div class="rules">
+<div><h3>Leave no trace</h3><p>Carry out everything you carry in, including food wrappers.</p></div>
+<div><h3>Share the path</h3><p>Step aside for uphill walkers and greet others kindly.</p></div>
+<div><h3>Respect wildlife</h3><p>Watch from a distance and never feed animals.</p></div>
+<div><h3>Stay on track</h3><p>Shortcuts damage plants and cause erosion.</p></div>
+</div>
+</div>
+</section>
+
+<section class="dusk">
+<div class="wrap"><h2>You do not need a mountain, only a start</h2><p>A short walk each day adds up to something quietly big. Lace up, step out and let the trail do the rest.</p></div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+<div class="head"><h2>Common questions</h2></div>
+<details><summary>How long should a beginner walk each day?</summary><p>Many people start with fifteen to thirty minutes at a comfortable pace and slowly add time as it feels easy.</p></details>
+<details><summary>Do I need special shoes?</summary><p>For paved paths, comfortable walking shoes are fine. For uneven or muddy trails, choose shoes with good grip and support.</p></details>
+<details><summary>Is it safe to walk alone?</summary><p>Many people do, on busy and well-known routes. Share your plan, stay aware of your surroundings and choose daylight hours.</p></details>
+<details><summary>Does Dailytrail give professional outdoor or medical advice?</summary><p>No. The site offers general information only. Please read the Disclaimer below.</p></details>
+</div>
+</section>
+
+<section class="legal" id="policies">
+<div class="wrap">
+<article id="disclaimer">
+<h2>Disclaimer</h2>
+<p class="upd">Last updated: November 2, 2026</p>
+<p>The content on Dailytrail is for general information and education only. It is not professional medical, fitness, navigation, rescue, legal or safety advice, and it does not create any professional relationship between you and us.</p>
+<p>Walking and hiking carry risks, including injury, weather changes, getting lost and wildlife encounters. Trail conditions, access rules and weather can change quickly. Consult a healthcare professional before starting new physical activity, check local rules and official forecasts, and use your own judgement. Do not attempt routes beyond your ability.</p>
+<p>Distances and times shown are general guides, and illustrations are generic. Any trademarks mentioned belong to their owners. You use this information at your own risk.</p>
+</article>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div>&copy; 2026 Dailytrail. All rights reserved.</div>
+<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="#disclaimer">Disclaimer</a></div>
+</div>
+</footer>
+</body>
+</html>
